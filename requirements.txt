@@ -1,0 +1,32 @@
+
+# Deep Learning
+torch
+torchvision
+
+# Data Processing
+numpy
+pandas
+scipy
+
+# Machine Learning
+scikit-learn
+matplotlib
+
+# API
+fastapi
+uvicorn
+python-multipart
+
+# Dashboard
+streamlit
+plotly
+
+# Data and Utilities
+requests
+tqdm
+pyyaml
+python-dotenv
+
+# Testing
+pytest
+
